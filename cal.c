@@ -22,3 +22,10 @@ h1 {
 
 
 }
+
+<h2>Qualification</h2>
+<ul>
+  <li>B.Tech in Computer Science - amity University</li>
+  <li>PUC from sdupuc College</li>
+  <li>SSLC from sdupuc High School</li>
+</ul>
