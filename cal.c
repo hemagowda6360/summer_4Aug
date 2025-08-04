@@ -6,7 +6,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Your Name</h1>
+  <h1>priya</h1>
   <p>Email: your.email@example.com</p>
   <p>Phone: 987654312</p>
 </body>
