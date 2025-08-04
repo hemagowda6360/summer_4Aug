@@ -22,3 +22,10 @@ h1 {
 
 
 }
+
+
+git checkout -b Skills
+echo "<h2>Skills</h2><ul><li>HTML</li><li>CSS</li><li>Git</li></ul>" >> index.html
+git add index.html
+git commit -m "Added skills section"
+git push -u origin Skills
