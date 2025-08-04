@@ -15,7 +15,7 @@
 body {
   font-family: Arial;
   background-color: pink;
-  padding: 10px;
+  padding: 20px;
 }
 h1 {
   color: #123;
