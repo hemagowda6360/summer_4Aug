@@ -18,7 +18,7 @@ body {
   padding: 10px;
 }
 h1 {
-  color: #333;
+  color: #123;
 
 
 }
