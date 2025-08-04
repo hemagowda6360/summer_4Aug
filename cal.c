@@ -29,3 +29,26 @@ h1 {
   <li>PUC from sdupuc College</li>
   <li>SSLC from sdupuc High School</li>
 </ul>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Your Name</h1>
+  <p>Email: your.email@example.com</p>
+  <p>Phone: 1234567890</p>
+
+  <h2>Qualification</h2>
+  <ul>
+    <li>B.Tech in Computer Science - XYZ University</li>
+    <li>PUC from ABC College</li>
+    <li>SSLC from DEF High School</li>
+  </ul>
+</body>
+</html>
