@@ -22,3 +22,9 @@ h1 {
 
 
 }
+
+git checkout -b Hobbies
+echo "<h2>Hobbies</h2><ul><li>Reading</li><li>Coding</li></ul>" >> index.html
+git add index.html
+git commit -m "Added hobbies section"
+git push -u origin Hobbies
