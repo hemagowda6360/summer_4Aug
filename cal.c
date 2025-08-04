@@ -8,7 +8,7 @@
 <body>
   <h1>Your Name</h1>
   <p>Email: your.email@example.com</p>
-  <p>Phone: 1234567890</p>
+  <p>Phone: 987654312</p>
 </body>
 </html>
 
