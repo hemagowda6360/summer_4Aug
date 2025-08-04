@@ -11,3 +11,12 @@
   <p>Phone: 1234567890</p>
 </body>
 </html>
+
+body {
+  font-family: Arial;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+h1 {
+  color: #333;
+}
